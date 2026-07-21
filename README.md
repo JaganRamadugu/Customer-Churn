@@ -116,15 +116,16 @@ The project prioritizes **high recall**, ensuring that customers likely to churn
 Evaluation includes:
 
 - Confusion Matrix
-![alt text](image-4.png)
+<img width="508" height="456" alt="image-4" src="https://github.com/user-attachments/assets/849a436a-93b8-41bc-ade9-544ff876984e" />
 - ROC Curve
-![alt text](image-3.png)
+<img width="540" height="548" alt="image-3" src="https://github.com/user-attachments/assets/1537ba08-034b-46f1-a48f-c8eb0972a908" />
 - Feature Importance
-![alt text](image-2.png)
+<img width="460" height="532" alt="image-2" src="https://github.com/user-attachments/assets/944a4e69-b18d-40d7-8881-0a2ac8dda9c1" />
 - Model Comparison Table
-![alt text](image-1.png)
+<img width="675" height="207" alt="image-1" src="https://github.com/user-attachments/assets/3275b6a4-2f8d-4c6f-a73f-424e5d4cc68e" />
 - Threshold Tuning
-![alt text](image.png)
+<img width="616" height="469" alt="image" src="https://github.com/user-attachments/assets/0fa7f3f1-ee15-4bdc-95d7-33f96cd82c44" />
+
 
 ---
 
